@@ -1,0 +1,251 @@
+import {
+  AccountBalanceWalletOutlined,
+  AnalyticsOutlined,
+  CreditCardOutlined,
+  HomeRounded,
+  InsightsOutlined,
+  ReceiptLongOutlined,
+  SavingsOutlined,
+  SettingsOutlined,
+} from "@mui/icons-material";
+
+export const navItems = [
+  { key: "dashboard", label: "Dashboard", icon: HomeRounded },
+  { key: "transactions", label: "Transactions", icon: ReceiptLongOutlined },
+  { key: "budgets", label: "Budgets", icon: AccountBalanceWalletOutlined },
+  { key: "reports", label: "Reports", icon: AnalyticsOutlined },
+  { key: "insights", label: "Insights", icon: InsightsOutlined },
+  { key: "settings", label: "Settings", icon: SettingsOutlined },
+];
+
+export const summaryCards = [
+  {
+    title: "This Month Expenses",
+    value: "₩1,284,000",
+    diff: "-12%",
+    positive: false,
+    cta: "View expense details",
+    icon: CreditCardOutlined,
+  },
+  {
+    title: "This Month Income",
+    value: "₩3,520,000",
+    diff: "+8%",
+    positive: true,
+    cta: "View income history",
+    icon: SavingsOutlined,
+  },
+];
+
+export const recentTransactions = [
+  {
+    id: "#TX-1024",
+    category: "Food",
+    note: "Lunch",
+    date: "2026-02-25",
+    payment: "KakaoPay",
+    amount: "-₩14,500",
+    status: "Posted",
+  },
+  {
+    id: "#TX-1023",
+    category: "Transit",
+    note: "Subway recharge",
+    date: "2026-02-24",
+    payment: "Credit Card",
+    amount: "-₩50,000",
+    status: "Posted",
+  },
+  {
+    id: "#TX-1022",
+    category: "Salary",
+    note: "Monthly payroll",
+    date: "2026-02-21",
+    payment: "Bank Transfer",
+    amount: "+₩3,200,000",
+    status: "Income",
+  },
+  {
+    id: "#TX-1021",
+    category: "Subscription",
+    note: "Music streaming",
+    date: "2026-02-20",
+    payment: "Debit Card",
+    amount: "-₩10,900",
+    status: "Recurring",
+  },
+];
+
+export const budgets = [
+  { name: "Food", used: 68, amount: "₩410,000" },
+  { name: "Transit", used: 42, amount: "₩125,000" },
+  { name: "Hobby", used: 81, amount: "₩230,000" },
+  { name: "Living", used: 54, amount: "₩320,000" },
+];
+
+export const monthlyBars = [
+  { month: "Oct", income: 82, expense: 48 },
+  { month: "Nov", income: 76, expense: 52 },
+  { month: "Dec", income: 88, expense: 63 },
+  { month: "Jan", income: 80, expense: 58 },
+  { month: "Feb", income: 92, expense: 61 },
+];
+
+export const dashboardCategoryBreakdown = [
+  { label: "Rent", value: 1100, color: "#83D0A9" },
+  { label: "Groceries", value: 483, color: "#E89F5B" },
+  { label: "Car Insurance", value: 502, color: "#E48AB6" },
+  { label: "Education", value: 630, color: "#F2CF72" },
+  { label: "Bills", value: 228, color: "#B38AE8" },
+];
+
+export const reportExpenseCategories = [
+  { label: "Rent", value: 1100, color: "#83D0A9" },
+  { label: "Education", value: 629.98, color: "#F2CF72" },
+  { label: "Car Insurance", value: 502.38, color: "#E48AB6" },
+  { label: "Grocery shopping", value: 483.14, color: "#E89F5B" },
+  { label: "Loan (Noah *2 + Euna *1)", value: 402.24, color: "#F47B6A" },
+  { label: "Euna Dental", value: 250, color: "#F1A95B" },
+  { label: "Bill (internet + telephone)", value: 228, color: "#B38AE8" },
+  { label: "Electronic", value: 103.53, color: "#C793F0" },
+  { label: "Liquor store", value: 86.69, color: "#6EA9F8" },
+  { label: "Gym", value: 84, color: "#7BD1AE" },
+  { label: "Gas", value: 76.06, color: "#E8C266" },
+  { label: "Subscription", value: 62.45, color: "#57C3D9" },
+  { label: "Transit", value: 12, color: "#5BA6E6" },
+];
+
+export const reportViewTabs = [
+  { key: "ledger", label: "Ledger" },
+  { key: "income", label: "Income" },
+  { key: "expense", label: "Expenses" },
+];
+
+export const reportBudgetRows = [
+  {
+    name: "Income",
+    plannedCad: 5000,
+    actualCad: 5363,
+    notes: "Noah 1,118 / Euna 224 / Noah 1,233 / Euna 238 / Euna 1,270",
+    carExpenseCad: 0,
+    date: "2026-02",
+    kind: "income",
+  },
+  {
+    name: "Tips",
+    plannedCad: 500,
+    actualCad: 835,
+    notes: "Euna 103 / Noah 285 / Noah 335 / Euna 112",
+    carExpenseCad: 0,
+    date: "2026-02",
+    kind: "income",
+  },
+  {
+    name: "Extra Money",
+    plannedCad: 0,
+    actualCad: 60,
+    notes: "Key ring sold (5pcs) $25 + tip $5 / Lunar New Year cash 20 / 10",
+    carExpenseCad: 0,
+    date: "2026-02",
+    kind: "income",
+  },
+  {
+    name: "Rent",
+    plannedCad: -1100,
+    actualCad: -1100,
+    notes: "",
+    carExpenseCad: 1100,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Bill (internet + phone)",
+    plannedCad: -228,
+    actualCad: -228,
+    notes: "Shaw/Rogers monthly payment + points credit applied",
+    carExpenseCad: 228,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Loan (Noah *2 + Euna *1)",
+    plannedCad: -402.24,
+    actualCad: -402.24,
+    notes: "Noah $143.16 + Euna $93.95 + Noah $165.13",
+    carExpenseCad: 402.24,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Euna Dental",
+    plannedCad: -250,
+    actualCad: -250,
+    notes: "Through Jan 2027",
+    carExpenseCad: 250,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Gym",
+    plannedCad: -84,
+    actualCad: -84,
+    notes: "",
+    carExpenseCad: 84,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Subscription",
+    plannedCad: -53,
+    actualCad: -62.45,
+    notes: "Canva (9.45), valid until Feb",
+    carExpenseCad: 62.45,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Car Insurance",
+    plannedCad: -502.38,
+    actualCad: -502.38,
+    notes: "Renews in Aug 2026",
+    carExpenseCad: 502.38,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Grocery shopping",
+    plannedCad: -600,
+    actualCad: -483.14,
+    notes: "E-mart / A-mart / Costco / Walmart mixed groceries",
+    carExpenseCad: 483.14,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Liquor store",
+    plannedCad: -100,
+    actualCad: -86.69,
+    notes: "Costco beer (Molson)",
+    carExpenseCad: 86.69,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Gas",
+    plannedCad: -80,
+    actualCad: -76.06,
+    notes: "Costco gas x2",
+    carExpenseCad: 76.06,
+    date: "2026-02",
+    kind: "expense",
+  },
+  {
+    name: "Life style",
+    plannedCad: -600,
+    actualCad: -850.47,
+    notes: "IKEA / gifts / food delivery / Amazon / misc shopping",
+    carExpenseCad: 0,
+    date: "2026-02",
+    kind: "expense",
+  },
+];
